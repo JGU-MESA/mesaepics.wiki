@@ -4,17 +4,17 @@
 2. Clone the mesaepics repository into your local directory
    > git clone git@github.com:JGU-MESA/mesaepics
 
-   Pull file largers than 100MB from the git large file storage
+   Pull file larger than 100MB from the git large file storage
 
    > git lfs pull 
 3. Create your own branch and switch to your branch
    > git branch YOUR BRANCH
 
    > git checkout YOUR BRANCH
-4. * 4.1 Creat a folder for your EPICS Device Support, naming after the device. 
-   * 4.2 Creat the version subfolder under the folder. e.g. V1.0. 
+4. * 4.1 Create a folder for your EPICS Device Support, naming after the device. 
+   * 4.2 Create the version subfolder under the folder. e.g. V1.0. 
        How to define version number, please see [Software versioning](https://de.wikipedia.org/wiki/Versionsnummer)
-   * 4.3 Creat subfolders device_config, ioc_config and SAVERST_config under the version folder.
+   * 4.3 Create subfolders device_config, ioc_config and SAVERST_config under the version folder.
 5. * 5.1 Copy the DEVICE.db DEVICE.proto DEVICE.subs files to the device_config folder. 
    * 5.2 Copy the startioc.DEVICE to the ioc_config folder. 
    * 5.3 Copy the AutoSaveSetup_DEVICE.cmd and info_DEVICE.sav to the SAVERST_config folder.
