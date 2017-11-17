@@ -3,7 +3,7 @@
 1. Open Git CMD or Git Bash and change the current working directory to the location where you want the cloned directory to be made.
 2. Clone the mesaepics repository into your local directory
    > git clone git@github.com:JGU-MESA/mesaepics
-   > pull file largers than 100MB from the git large file storage
+   ### pull file largers than 100MB from the git large file storage
    > git lfs pull 
 3. Create your own branch and switch to your branch
    > git branch YOUR BRANCH
