@@ -12,12 +12,6 @@
    * 4.2 Creat the version subfolder under the folder. e.g. V1.0. 
        How to define version number, please see [Software versioning](https://de.wikipedia.org/wiki/Versionsnummer)
    * 4.3 Creat subfolders device_config, ioc_config and SAVERST_config under the version folder.
-
-       > mesaepics> 
-> > DEVICE> > > Version> > > > device_config/DEVICE.db DEVICE.subs DEVICE.proto
-                               > > > > ioc_config/startioc.DEVICE
-                               > > > > SAVERST_config/AutoSaveSetup.DEVICE, init_DEVICE.sav
-                               > > > > README
 5. * 5.1 Copy the DEVICE.db DEVICE.proto DEVICE.subs files to the device_config folder. 
    * 5.2 Copy the startioc.DEVICE to the ioc_config folder. 
    * 5.3 Copy the AutoSaveSetup_DEVICE.cmd and info_DEVICE.sav to the SAVERST_config folder.
@@ -32,22 +26,4 @@
 
 
 
-
-
-
-
-
-Preference add git repository https://github.com/JGU-MESA/mesacss.git
-
-File>Import>Git>Projects from Git>Clone URL >Branch selection>setting Directory (e.g. C:\Users\Bai\CSS-Workspaces\Default)>import as general project>
-
-right click>share project>
-
-
-Modules/A/version1
-
-creat a folder "device name"> create a folder with version "V 1.0",
-/device configuration .db .proto .subs
-/ioc configuration st.cmd
-/SAVE&RST configuration init_positions.sav autosave ...
 
