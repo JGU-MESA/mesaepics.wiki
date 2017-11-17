@@ -8,10 +8,10 @@
 3. Create your own branch and switch to your branch
    > git branch YOUR BRANCH
    > git checkout YOUR BRANCH
-4. 4.1 Creat a folder for your EPICS Device Support, naming after the device. 
-   4.2 Creat the version subfolder under the folder. e.g. V1.0
+4. * 4.1 Creat a folder for your EPICS Device Support, naming after the device. 
+   * 4.2 Creat the version subfolder under the folder. e.g. V1.0
        How to define version number, please see [Software versioning](https://de.wikipedia.org/wiki/Versionsnummer)
-   4.3 Creat subfolders device_config, ioc_config and SAVERST_config under the version folder.
+   * 4.3 Creat subfolders device_config, ioc_config and SAVERST_config under the version folder.
 
        mesaepics/DEVICE/Version/device_config/DEVICE.db DEVICE.subs DEVICE.proto
                                /ioc_config/startioc.DEVICE
