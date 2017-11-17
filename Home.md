@@ -4,7 +4,7 @@
 2. Clone the mesaepics repository into your local directory
    > git clone git@github.com:JGU-MESA/mesaepics
 
-   > pull file largers than 100MB from the git large file storage
+   Pull file largers than 100MB from the git large file storage
 
    > git lfs pull 
 3. Create your own branch and switch to your branch
