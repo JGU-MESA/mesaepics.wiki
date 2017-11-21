@@ -5,7 +5,7 @@
    > git clone git@github.com:JGU-MESA/mesaepics
 
     Clone a specific Git branch 
-   > git clone -b YOUR BRANCH https://github.com/JGU-MESA/mesacss.git
+   > git clone -b YOUR BRANCH https://github.com/JGU-MESA/mesaepics.git
 
    Pull file larger than 100MB from the git large file storage
 
