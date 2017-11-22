@@ -5,11 +5,11 @@
 
 If you get merge conflicts, something like
 
- "_Auto-merging ..._
+         Auto-merging ...
 
- _CONFLICT (content): Merge conflict in ..._
+         CONFLICT (content): Merge conflict in ...
 
- _Automatic merge failed; fix conflicts and then commit the result."_
+         Automatic merge failed; fix conflicts and then commit the result.
 
 2. Check merge conflict
 
