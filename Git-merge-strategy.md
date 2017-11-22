@@ -39,5 +39,35 @@ You will see conflict message, something like:
 
         both modified:   ...
 
-
+3. Open your favorite text editor, such as Vim, and navigate to the file that has merge conflicts.
+4. To see the beginning of the merge conflict in your file, search the file for the conflict marker <<<<<<<. When you open the file in your text editor, you'll see the changes from the HEAD or base branch after the line <<<<<<< HEAD. Next, you'll see =======, which divides your changes from the changes in the other branch, followed by >>>>>>> BRANCH-NAME. In the following example, one person wrote "use git!" in the base or HEAD branch and another person wrote "Git is a powerful tool." in the compare branch or branch-a.
  
+        If you work for MESA epics and CSS, please
+
+        <<<<<<< HEAD
+
+        use git!
+
+        =======
+
+        Git is a powerful tool.
+
+        >>>>>>> branch-a
+
+5. Decide if you want to keep only your branch's changes, keep only the other branch's changes, or make a brand new change, which may incorporate changes from both branches. Delete the conflict markers <<<<<<<, =======, >>>>>>> and make the changes you want in the final merge. 
+
+5.1 If you want to keep only your branch's changes
+
+> git merge --strategy-option theirs YOUR BRANCH
+
+5.2 If you want to keep master branch's changes
+
+> git merge --strategy-option ours YOUR BRANCH
+
+6. Add your changes and Commit your changes with a comment.
+
+> git add 
+
+> git commit -m ""
+
+> git merge master
