@@ -5,11 +5,11 @@
 
 If you get merge conflicts, something like
 
-"Auto-merging ...
+"___Auto-merging ...___
 
-CONFLICT (content): Merge conflict in ...
+___CONFLICT (content): Merge conflict in ...___
 
-Automatic merge failed; fix conflicts and then commit the result."
+___Automatic merge failed; fix conflicts and then commit the result.___"
 
 2. Check merge conflict
 
@@ -17,28 +17,28 @@ Automatic merge failed; fix conflicts and then commit the result."
 
 You will see conflict message, something like:
 
-"On branch master
+"_On branch master_
 
-Your branch is ahead of 'origin/master' by 1 commit.
+_Your branch is ahead of 'origin/master' by 1 commit._
 
-  (use "git push" to publish your local commits)
+  _(use "git push" to publish your local commits)_
 
-You have unmerged paths.
+_You have unmerged paths._
 
-  (fix conflicts and run "git commit")
+  _(fix conflicts and run "git commit")_
 
-  (use "git merge --abort" to abort the merge)
+  _(use "git merge --abort" to abort the merge)_
 
 
-Changes to be committed:
+_Changes to be committed:_
 
-        new file:   ...
+        _new file:   ..._
 
-Unmerged paths:
+_Unmerged paths:_
 
-  (use "git add <file>..." to mark resolution)
+  _(use "git add <file>..." to mark resolution)_
 
-        both modified:   ..."
+        _both modified:   ..._"
 
 
  
