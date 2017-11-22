@@ -30,13 +30,13 @@ _You have unmerged paths._
   _(use "git merge --abort" to abort the merge)_
 
 
-_Changes to be committed:_
+        _Changes to be committed:_
 
         _new file:   ..._
 
-_Unmerged paths:_
+        _Unmerged paths:_
 
-  _(use "git add <file>..." to mark resolution)_
+          _(use "git add <file>..." to mark resolution)_
 
         _both modified:   ..._"
 
