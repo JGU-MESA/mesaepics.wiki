@@ -31,7 +31,7 @@
 
    If you have a file larger than 100MB, please use [git large file storage](https://help.github.com/articles/moving-a-file-in-your-repository-to-git-large-file-storage/)
    
-## Only when you finish a released version, you are allowed to merge to the master branch. If you have a merge conflict, please make use of git merge strategy. 
+## Only when you finish a released version, you are allowed to merge to the master branch. If you have a merge conflict, please make use of [git merge strategy](https://github.com/JGU-MESA/mesaepics/wiki/Git-merge-strategy). 
 
 
 
