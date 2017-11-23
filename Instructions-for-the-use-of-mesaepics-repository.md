@@ -4,16 +4,18 @@
 2. Clone the mesaepics repository into your local directory
    > git clone git@github.com:JGU-MESA/mesaepics
 
-    Clone a specific Git branch 
-   > git clone -b YOUR BRANCH https://github.com/JGU-MESA/mesaepics.git
-
-   Pull file larger than 100MB from the git large file storage
-
-   > git lfs pull 
 3. Create your own branch and switch to your branch
    > git branch YOUR BRANCH
 
    > git checkout YOUR BRANCH
+   
+Or
+    Clone a specific Git branch 
+   > git clone -b YOUR BRANCH https://github.com/JGU-MESA/mesaepics.git
+
+   Pull file larger than 100MB from the git large file storage
+   > git lfs pull 
+ 
 4. * 4.1 Create a folder for your EPICS Device Support, naming after the device. 
    * 4.2 Create the version subfolder under the folder. e.g. V1.0. 
        How to define version number, please see [Software versioning](https://de.wikipedia.org/wiki/Versionsnummer)
