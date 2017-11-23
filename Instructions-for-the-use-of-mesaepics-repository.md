@@ -13,7 +13,7 @@ Or
     clone a specific Git branch (if you have done step 1 to 3, please ignore this step)
    > git clone -b YOUR BRANCH https://github.com/JGU-MESA/mesaepics.git
 
-   when you want to work on files larger than 100MB, please pull file larger than 100MB from the git large file storage
+   If you want to work on files larger than 100MB, please pull file larger than 100MB from the git large file storage
    > git lfs pull 
  
 4. * 4.1 Create a folder for your EPICS Device Support, naming after the device. 
