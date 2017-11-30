@@ -11,6 +11,10 @@
    > git fetch origin YOUR BRANCH
 
    > git checkout YOUR BRANCH
+
+   Update a local branch with the changes from a tracked remote branch
+   > git pull origin YOUR BRANCH
+
    
 Or
     clone a specific Git branch (if you have done step 1 to 3, please ignore this step)
